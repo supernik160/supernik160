@@ -20,7 +20,7 @@
 
 ### 🌐 Conecta conmigo
 <p align="center">
-  <a href="https://www.linkedin.com/in/nicol%C3%A1s-regueira-piquenque-258084370" target="_blank">
+  <a href="https://www.linkedin.com/in/nicol%C3%A1s-regueira" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" />
   </a>
   <a href="nico.regueira.piquenque@gmail.com">
